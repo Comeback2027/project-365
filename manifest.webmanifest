@@ -1,0 +1,10 @@
+{
+  "name": "Project 365",
+  "short_name": "Project 365",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f7f8",
+  "theme_color": "#ffffff",
+  "description": "A simple personal planner and daily score tracker for 2027.",
+  "icons": []
+}
